@@ -5,7 +5,7 @@ Code to fit rotation curves in [SPARC](https://arxiv.org/abs/1606.09251).
 
 ## Installation
 ```
-git clone git@github.com:Richard-Sti/RCfit.git
+git clone git@github.com:RajanAadi/Generalized-NFW-RCFit.git
 
 # Go to the cloned directory
 cd RCfit
@@ -22,7 +22,7 @@ python -m pip install -e .
 ## License and Citation
 
 If you use or find useful any of the code in this repository, please cite the following paper:
-
+https://nhsjs.com/2024/modeling-the-inner-slope-of-dark-matter-rotation-curves-using-the-generalized-nfw-profile/
 -
 
 ```
@@ -44,6 +44,7 @@ with this program; if not, write to the Free Software Foundation, Inc.,
 
 ## Contributors
 - Richard Stiskalek (University of Oxford)
+- Adhyatma Rajan
 
 
 ## Examples
